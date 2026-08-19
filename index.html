@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050505" />
+    <title>IncWeb — цифровые продукты с характером</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="noise" aria-hidden="true"></canvas>
+    <div class="site-frame">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="IncWeb, на главную">
+          <span class="brand-mark">I/</span><span>INCWEB</span>
+        </a>
+        <div class="topbar__status"><i></i> ОТКРЫТЫ ДЛЯ ЗАКАЗОВ</div>
+        <a class="topbar__link" href="https://t.me/webusered" target="_blank" rel="noreferrer">TELEGRAM <span>↗</span></a>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero__grain"></div>
+          <div class="hero__copy">
+            <p class="eyebrow"><span>001</span> WEB DEVELOPMENT STUDIO</p>
+            <h1 id="hero-title">САЙТЫ.<br /><em>СЕРВИСЫ.</em><br />СИСТЕМЫ.</h1>
+            <p class="hero__description">IncWeb превращает сложную задачу в ясный цифровой продукт: с характером, логикой и измеримым эффектом.</p>
+            <div class="hero__actions">
+              <a class="button button--orange" href="https://t.me/webusered" target="_blank" rel="noreferrer">ОБСУДИТЬ ПРОЕКТ <span>↗</span></a>
+              <a class="text-link" href="#services">СМОТРЕТЬ УСЛУГИ <span>↓</span></a>
+            </div>
+          </div>
+
+          <div class="object-stage" data-webgl-object>
+            <div class="object-stage__reticle" aria-hidden="true"></div>
+            <canvas class="object-stage__canvas" aria-label="Интерактивный трёхмерный объект IncWeb"></canvas>
+            <img class="object-stage__fallback" src="./assets/incstick.png" alt="Рваный бумажный знак IncWeb" draggable="false" />
+            <span class="object-stage__tag object-stage__tag--one">ORIGIN / INCWEB</span>
+            <span class="object-stage__tag object-stage__tag--two">DRAG THE LIGHT</span>
+          </div>
+
+          <div class="hero__meta">
+            <span>ЦЕНА ПРОЕКТА<br /><b>ОТ $10</b></span>
+            <span>ПОДХОД<br /><b>ДИЗАЙН × ЛОГИКА</b></span>
+            <span>ФОРМАТ<br /><b>REMOTE / WORLDWIDE</b></span>
+          </div>
+          <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
+        </section>
+
+        <section class="services" id="services" aria-labelledby="services-title">
+          <div class="section-head">
+            <p class="eyebrow"><span>002</span> ВОЗМОЖНОСТИ / PRODUCTS</p>
+            <div class="section-head__row"><h2 id="services-title">НЕ ПРОСТО<br /><em>СТРАНИЦЫ.</em></h2><p>Каждый проект — самостоятельный инструмент, которым удобно пользоваться и который хочется показать.</p></div>
+          </div>
+          <article class="product-feature">
+            <div class="product-feature__visual">
+              <div class="product-window">
+                <div class="product-window__bar"><span>INCMAP / LIVE PREVIEW</span><i></i><i></i><i></i></div>
+                <div class="map-grid"><span class="map-route map-route--a"></span><span class="map-route map-route--b"></span><span class="map-pin pin--a">01</span><span class="map-pin pin--b">02</span><span class="map-pin pin--c">03</span><div class="map-card"><b>INC MAP</b><small>METADATA ANALYSIS</small><strong>48</strong><span>GPS MARKERS</span></div></div>
+              </div>
+              <span class="product-feature__caption">SCREEN / PRODUCT PREVIEW — 01</span>
+            </div>
+            <div class="product-feature__copy">
+              <div class="service-card__index">03 / AUTOMATE</div>
+              <div class="product-feature__title-row"><h3>IncMap</h3><span>↗</span></div>
+              <p class="product-feature__lead">Генератор карт по метаданным</p>
+              <p>Инструмент для операторов и кураторов: автоматически обрабатывает фотоотчёты и визуализирует GPS-метки на карте OpenStreetMap.</p>
+              <ol class="product-feature__steps"><li><b>01</b> Извлекает GPS-координаты из фотографий.</li><li><b>02</b> Создаёт HTML-карту с метками.</li><li><b>03</b> Помогает анализировать кучность и нарушения правил.</li></ol>
+              <a class="text-link" href="https://t.me/webusered" target="_blank" rel="noreferrer">ЗАПРОСИТЬ ДЕМО <span>↗</span></a>
+            </div>
+          </article>
+          <div class="service-grid">
+            <article class="service-card service-card--mini"><div class="service-card__index">01 / CALCULATE</div><h3>Калькуляторы<br />дохода</h3><p>Цифры, сценарии и понятное действие в одном экране.</p><div class="screen-placeholder"><span>SCREEN / ADD YOUR PREVIEW</span><b>↗</b></div></article>
+            <article class="service-card service-card--mini"><div class="service-card__index">02 / TRADE</div><h3>Автомагазины<br />криптовалюты</h3><p>Витрины с логикой заказа и коротким путём до оплаты.</p><div class="screen-placeholder screen-placeholder--amber"><span>SCREEN / ADD YOUR PREVIEW</span><b>↗</b></div></article>
+          </div>
+        </section>
+
+        <section class="manifesto">
+          <p class="eyebrow"><span>003</span> РАБОЧИЙ ПРОЦЕСС</p>
+          <p class="manifesto__lead">ЧЁТКАЯ ИДЕЯ. <span>СИЛЬНАЯ</span> ВИЗУАЛЬНАЯ СИСТЕМА. И КОД, КОТОРЫЙ НЕ СОЗДАЁТ ЛИШНЕЙ РАБОТЫ.</p>
+          <div class="process">
+            <div><b>01</b><span>Исследуем<br />задачу</span></div>
+            <div><b>02</b><span>Собираем<br />прототип</span></div>
+            <div><b>03</b><span>Запускаем<br />систему</span></div>
+          </div>
+        </section>
+
+        <section class="contact" aria-labelledby="contact-title">
+          <p class="eyebrow"><span>004</span> СТАРТ ПРОЕКТА</p>
+          <h2 id="contact-title">ЕСТЬ ЗАДАЧА?<br /><em>ПИШИТЕ.</em></h2>
+          <a class="contact__telegram" href="https://t.me/webusered" target="_blank" rel="noreferrer">@webusered <span>↗</span></a>
+          <p class="contact__note">Ответлю, задам нужные вопросы и предложу следующий шаг.</p>
+        </section>
+      </main>
+
+      <footer><span>INCWEB © 2026</span><span>MADE WITH INTENT</span><span>FROM $10</span></footer>
+    </div>
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
